@@ -1,0 +1,35 @@
+Đã sao lưu dataset hiện tại vào dataset\_ban_cu\20261115_213356
+▶ Làm sạch lại từ dataset/products_raw.csv
+Đọc 1358 bản ghi thô từ dataset/products_raw.csv
+[1/3] Đã xuất 1358 bản ghi DỮ LIỆU THÔ ra: D:\BIGDATA\repo\crawl\..\dataset\products_raw.csv
+[2/3] Đã xuất 1239 bản ghi DỮ LIỆU SẠCH ra: D:\BIGDATA\repo\crawl\..\dataset\products_cleaned.csv
+[3/3] Đã nạp thành công 1239 bản ghi thực tế vào MySQL (Bảng products)!
+✔ Xong: Làm sạch lại từ dataset/products_raw.csv
+▶ Lọc giá bất thường giữa các sàn
+Tổng: 1239 dòng | xóa 95 dòng sau 2 lượt (thấp hơn sàn khác > 10%) | còn 1144 dòng
+Xóa theo sàn: {'TGDD': 91, 'CellphoneS': 4}
+  - TGDD       Nokia 220 4G (Cam)                                    590,000 <    1,100,000 (-46.4%)
+  - TGDD       OPPO Find X9s 12GB/256GB (Tím nhạt)                14,270,000 <   24,490,000 (-41.7%)
+  - TGDD       OPPO Find X9s 12GB/256GB (Xám)                     14,270,000 <   24,490,000 (-41.7%)
+  - TGDD       OPPO Find X9s 12GB/256GB (Cam nhạt)                14,350,000 <   24,490,000 (-41.4%)
+  - TGDD       HONOR X5c Plus 4GB/128GB (Xanh)                     2,300,000 <    3,910,000 (-41.2%)
+  - TGDD       iPhone 16e 128GB (Đen)                             11,800,000 <   18,990,000 (-37.9%)
+  - TGDD       iPhone 16e 128GB (Trắng)                           11,800,000 <   18,990,000 (-37.9%)
+  - TGDD       OPPO A6c 4GB/64GB (Tím)                             2,920,000 <    4,690,000 (-37.7%)
+  - TGDD       OPPO A6c 4GB/128GB (Tím)                            3,560,000 <    5,690,000 (-37.4%)
+  - TGDD       Samsung Galaxy Z Fold7 5G 12GB/256GB (Xanh Navy)   24,390,000 <   38,590,000 (-36.8%)
+  - TGDD       Samsung Galaxy A17 4GB/128GB (Xanh nhạt)            3,570,000 <    5,490,000 (-35.0%)
+  - TGDD       HONOR X5c Plus 4GB/64GB (Xanh)                      2,420,000 <    3,610,000 (-33.0%)
+  - TGDD       HONOR X9d 5G 8GB/256GB (Vàng)                       7,540,000 <   11,240,000 (-32.9%)
+  - TGDD       Xiaomi Redmi 17 4G 4GB/128GB (Đen)                  3,420,000 <    5,090,000 (-32.8%)
+  - TGDD       HONOR X5c Plus 4GB/64GB (Đen)                       2,440,000 <    3,610,000 (-32.4%)
+Đã ghi D:\BIGDATA\repo\dataset\products_cleaned.csv và D:\BIGDATA\repo\dataset\products_removed_price_outliers.csv
+✔ Xong: Lọc giá bất thường giữa các sàn
+▶ Nạp dữ liệu sạch vào MySQL
+Đọc dataset\products_cleaned.csv: 1144 dòng, 13 cột
+   CellphoneS     395 sản phẩm
+   FPTShop        305 sản phẩm
+   TGDD           444 sản phẩm
+Đã nạp 1144 dòng vào MySQL ecommerce_db.products
+✔ Xong: Nạp dữ liệu sạch vào MySQL
+Kiểm tra dữ liệu: CSV thô=1358, CSV sạch=1144, MySQL=1144

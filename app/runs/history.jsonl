@@ -1,0 +1,14 @@
+{"time": "2026-11-15 20:38:23", "step": "cluster_up", "ok": false, "seconds": 0.8, "checks": {}, "log": "app\\runs\\20261115_203823_cluster_up.log"}
+{"time": "2026-11-15 20:44:20", "step": "cluster_up", "ok": false, "seconds": 42.5, "checks": {}, "log": "app\\runs\\20261115_204420_cluster_up.log"}
+{"time": "2026-11-15 20:55:21", "step": "collect", "ok": false, "seconds": 6.8, "checks": {}, "log": "app\\runs\\20261115_205521_collect.log"}
+{"time": "2026-11-15 20:57:07", "step": "cluster_up", "ok": true, "seconds": 72.5, "checks": {}, "log": "app\\runs\\20261115_205707_cluster_up.log"}
+{"time": "2026-11-15 20:58:18", "step": "collect", "ok": true, "seconds": 10.0, "checks": {"CSV thô": 1358, "CSV sạch": 1144, "MySQL": 1144}, "log": "app\\runs\\20261115_205818_collect.log"}
+{"time": "2026-11-15 21:01:16", "step": "hadoop", "ok": true, "seconds": 178.0, "checks": {"MySQL": 1144, "HDFS": 1144, "Thứ tự cột": "đúng"}, "log": "app\\runs\\20261115_210116_hadoop.log"}
+{"time": "2026-11-15 21:09:15", "step": "mapreduce", "ok": true, "seconds": 478.9, "checks": {"MR1": "32 dòng", "MR2": "16 dòng", "MR3": "3 dòng", "MR4": "4 dòng", "MR5": "78 dòng", "MR6": "17 dòng", "MR7": "16 dòng", "MR8": "60 dòng", "MR9": "196 dòng"}, "log": "app\\runs\\20261115_210915_mapreduce.log"}
+{"time": "2026-11-15 21:26:03", "step": "mapreduce", "ok": true, "seconds": 53.6, "checks": {"MR1": "32 dòng"}, "log": "app\\runs\\20261115_212603_mapreduce.log"}
+{"time": "2026-11-15 21:34:05", "step": "collect", "ok": true, "seconds": 8.8, "checks": {"CSV thô": 1358, "CSV sạch": 1144, "MySQL": 1144}, "log": "app\\runs\\20261115_213405_collect.log"}
+{"time": "2026-11-15 21:36:51", "step": "hadoop", "ok": true, "seconds": 165.9, "checks": {"MySQL": 1144, "HDFS": 1144, "Thứ tự cột": "đúng"}, "log": "app\\runs\\20261115_213651_hadoop.log"}
+{"time": "2026-11-15 21:37:38", "step": "mapreduce", "ok": true, "seconds": 46.8, "checks": {"MR1": "32 dòng"}, "log": "app\\runs\\20261115_213738_mapreduce.log"}
+{"time": "2026-11-15 21:40:53", "step": "collect", "ok": true, "seconds": 8.7, "checks": {"CSV thô": 1358, "CSV sạch": 1144, "MySQL": 1144}, "log": "app\\runs\\20261115_214053_collect.log"}
+{"time": "2026-11-15 21:45:01", "step": "hadoop", "ok": true, "seconds": 247.9, "checks": {"MySQL": 1144, "HDFS": 1144, "Thứ tự cột": "đúng"}, "log": "app\\runs\\20261115_214501_hadoop.log"}
+{"time": "2026-11-15 21:57:41", "step": "mapreduce", "ok": true, "seconds": 759.3, "checks": {"MR1": "32 dòng", "MR2": "16 dòng", "MR3": "3 dòng", "MR4": "4 dòng", "MR5": "78 dòng", "MR6": "17 dòng", "MR7": "16 dòng", "MR8": "60 dòng", "MR9": "196 dòng"}, "log": "app\\runs\\20261115_215741_mapreduce.log"}

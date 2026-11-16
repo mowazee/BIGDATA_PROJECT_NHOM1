@@ -1,0 +1,111 @@
+
+Đọc 1144 dòng hợp lệ từ hdfs://namenode:9000/user/hadoop/hive/warehouse/products trong 20.52 giây
+Spark 3.0.0 · Python 3.7.7 · master spark://spark-master:7077 · 1 partition đầu vào
+###BEGIN MR1
+CellphoneS_Apple	149
+CellphoneS_HONOR	8
+CellphoneS_Nubia	10
+CellphoneS_OPPO	21
+CellphoneS_Other	6
+CellphoneS_Samsung	109
+CellphoneS_Sony	7
+CellphoneS_Tecno	11
+CellphoneS_Xiaomi	74
+FPTShop_Apple	106
+FPTShop_Benco	2
+FPTShop_HONOR	40
+FPTShop_Itel	2
+FPTShop_Masstel	5
+FPTShop_Nokia	8
+FPTShop_OPPO	36
+FPTShop_Other	4
+FPTShop_Samsung	50
+FPTShop_Tecno	5
+FPTShop_Xiaomi	47
+TGDD_Apple	80
+TGDD_HONOR	9
+TGDD_Motorola	32
+TGDD_Nokia	1
+TGDD_Nubia	18
+TGDD_OPPO	48
+TGDD_Other	13
+TGDD_Realme	37
+TGDD_Samsung	90
+TGDD_Tecno	6
+TGDD_Vivo	37
+TGDD_Xiaomi	73
+###END MR1
+MR1 – Số sản phẩm theo Sàn & Thương hiệu: 32 dòng, 1.96 giây
+###BEGIN MR2
+Phone_Apple	So_Luong:335 | Min:13.490.000 | Max:103.990.000 | TB:39.736.268
+Phone_Benco	So_Luong:2 | Min:3.190.000 | Max:3.190.000 | TB:3.190.000
+Phone_HONOR	So_Luong:57 | Min:2.620.000 | Max:33.990.000 | TB:10.425.789
+Phone_Itel	So_Luong:2 | Min:3.490.000 | Max:3.490.000 | TB:3.490.000
+Phone_Masstel	So_Luong:5 | Min:600.000 | Max:800.000 | TB:680.000
+Phone_Motorola	So_Luong:32 | Min:2.420.000 | Max:18.000.000 | TB:6.536.875
+Phone_Nokia	So_Luong:9 | Min:600.000 | Max:1.100.000 | TB:801.111
+Phone_Nubia	So_Luong:28 | Min:2.290.000 | Max:9.790.000 | TB:4.977.142
+Phone_OPPO	So_Luong:105 | Min:3.300.000 | Max:64.990.000 | TB:16.202.095
+Phone_Other	So_Luong:23 | Min:500.000 | Max:12.310.000 | TB:7.353.312
+Phone_Realme	So_Luong:37 | Min:2.610.000 | Max:13.350.000 | TB:5.430.270
+Phone_Samsung	So_Luong:249 | Min:2.590.000 | Max:60.590.000 | TB:18.469.678
+Phone_Sony	So_Luong:7 | Min:23.990.000 | Max:36.990.000 | TB:31.418.571
+Phone_Tecno	So_Luong:22 | Min:3.260.000 | Max:9.390.000 | TB:5.638.181
+Phone_Vivo	So_Luong:37 | Min:3.140.000 | Max:36.990.000 | TB:9.109.189
+Phone_Xiaomi	So_Luong:194 | Min:2.810.000 | Max:39.990.000 | TB:10.099.381
+###END MR2
+MR2 – Giá Min / Max / TB theo Danh mục & Thương hiệu: 16 dòng, 1.68 giây
+###BEGIN MR3
+CellphoneS	So_SP:395 | Dang_Giam_Gia:347 (87.8%) | Giam_TB:13.78% | Giam_TB_SP_Co_Giam:15.68%
+FPTShop	So_SP:305 | Dang_Giam_Gia:179 (58.7%) | Giam_TB:7.2% | Giam_TB_SP_Co_Giam:12.27%
+TGDD	So_SP:444 | Dang_Giam_Gia:399 (89.9%) | Giam_TB:23.0% | Giam_TB_SP_Co_Giam:25.59%
+###END MR3
+MR3 – % giảm giá trung bình theo Sàn: 3 dòng, 1.49 giây
+###BEGIN MR4
+1_Gia_Re_(<7Tr)	317
+2_Tam_Trung_(7-15Tr)	263
+3_Can_Cao_Cap_(15-25Tr)	197
+4_Cao_Cap_(>25Tr)	367
+###END MR4
+MR4 – Số sản phẩm theo Phân khúc giá: 4 dòng, 1.62 giây
+###BEGIN MR6
+12GB_1024GB	So_Luong:30 | Gia_TB:39.982.000
+12GB_2048GB	So_Luong:6 | Gia_TB:60.990.000
+12GB_256GB	So_Luong:173 | Gia_TB:20.106.069
+12GB_512GB	So_Luong:93 | Gia_TB:28.353.440
+16GB_1024GB	So_Luong:15 | Gia_TB:42.363.333
+16GB_512GB	So_Luong:22 | Gia_TB:33.930.000
+3GB_64GB	So_Luong:11 | Gia_TB:3.243.636
+4GB_128GB	So_Luong:96 | Gia_TB:4.831.458
+4GB_256GB	So_Luong:7 | Gia_TB:15.225.714
+4GB_64GB	So_Luong:53 | Gia_TB:3.584.150
+6GB_128GB	So_Luong:77 | Gia_TB:8.119.610
+6GB_256GB	So_Luong:40 | Gia_TB:12.575.250
+8GB_1024GB	So_Luong:32 | Gia_TB:60.911.875
+8GB_128GB	So_Luong:135 | Gia_TB:12.115.481
+8GB_2048GB	So_Luong:28 | Gia_TB:82.775.714
+8GB_256GB	So_Luong:210 | Gia_TB:17.221.190
+8GB_512GB	So_Luong:76 | Gia_TB:35.557.894
+###END MR6
+MR6 – Số lượng & giá TB theo cấu hình RAM-ROM: 17 dòng, 2.26 giây
+###BEGIN MR7
+Apple	So_SP:335 | SP_Co_Danh_Gia:284 | Sao_TB:4.95 | Sao_TB_Trong_So:4.99 | Tong_Luot_DG:106566
+Benco	So_SP:2 | SP_Co_Danh_Gia:2 | Sao_TB:4.5 | Sao_TB_Trong_So:4.5 | Tong_Luot_DG:44
+HONOR	So_SP:57 | SP_Co_Danh_Gia:49 | Sao_TB:4.98 | Sao_TB_Trong_So:5.0 | Tong_Luot_DG:22673
+Itel	So_SP:2 | SP_Co_Danh_Gia:2 | Sao_TB:5.0 | Sao_TB_Trong_So:5.0 | Tong_Luot_DG:2
+Masstel	So_SP:5 | SP_Co_Danh_Gia:5 | Sao_TB:5.0 | Sao_TB_Trong_So:5.0 | Tong_Luot_DG:597
+Motorola	So_SP:32 | SP_Co_Danh_Gia:32 | Sao_TB:4.9 | Sao_TB_Trong_So:4.9 | Tong_Luot_DG:419
+Nokia	So_SP:9 | SP_Co_Danh_Gia:9 | Sao_TB:4.86 | Sao_TB_Trong_So:4.92 | Tong_Luot_DG:937
+Nubia	So_SP:28 | SP_Co_Danh_Gia:22 | Sao_TB:4.96 | Sao_TB_Trong_So:4.95 | Tong_Luot_DG:17
+OPPO	So_SP:105 | SP_Co_Danh_Gia:90 | Sao_TB:4.94 | Sao_TB_Trong_So:4.99 | Tong_Luot_DG:8781
+Other	So_SP:23 | SP_Co_Danh_Gia:23 | Sao_TB:4.85 | Sao_TB_Trong_So:4.79 | Tong_Luot_DG:252
+Realme	So_SP:37 | SP_Co_Danh_Gia:37 | Sao_TB:4.92 | Sao_TB_Trong_So:4.9 | Tong_Luot_DG:103
+Samsung	So_SP:249 | SP_Co_Danh_Gia:158 | Sao_TB:4.93 | Sao_TB_Trong_So:4.98 | Tong_Luot_DG:12874
+Sony	So_SP:7 | SP_Co_Danh_Gia:0 | Sao_TB:0 | Sao_TB_Trong_So:0 | Tong_Luot_DG:0
+Tecno	So_SP:22 | SP_Co_Danh_Gia:11 | Sao_TB:4.97 | Sao_TB_Trong_So:4.96 | Tong_Luot_DG:138
+Vivo	So_SP:37 | SP_Co_Danh_Gia:37 | Sao_TB:4.92 | Sao_TB_Trong_So:4.9 | Tong_Luot_DG:224
+Xiaomi	So_SP:194 | SP_Co_Danh_Gia:155 | Sao_TB:4.95 | Sao_TB_Trong_So:4.99 | Tong_Luot_DG:10307
+###END MR7
+MR7 – Điểm sao TB (trọng số lượt đánh giá) theo Thương hiệu: 16 dòng, 1.46 giây
+###TIMING MR1=1.963;MR2=1.676;MR3=1.487;MR4=1.617;MR6=2.260;MR7=1.457;TOTAL=39.179
+Tổng thời gian (kể cả đọc dữ liệu): 39.18 giây

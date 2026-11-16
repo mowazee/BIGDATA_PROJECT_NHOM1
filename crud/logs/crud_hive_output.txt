@@ -1,28 +1,53 @@
-null                                                   nullnull                                                   nullnull                                                   nullnull                                                   nullnull                                                   nullnull                                                   nullnull                                                   nullnull                                                   nullnull                                                   nullnull                                                   nullnull                                                   null+--------+------+
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/opt/hive/lib/log4j-slf4j-impl-2.6.2.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/opt/hadoop-2.7.4/share/hadoop/common/lib/slf4j-log4j12-1.7.10.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.apache.logging.slf4j.Log4jLoggerFactory]
+Connecting to jdbc:hive2://localhost:10000
+Connected to: Apache Hive (version 2.3.2)
+Driver: Hive JDBC (version 2.3.2)
+Transaction isolation: TRANSACTION_REPEATABLE_READ
+0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> No rows affected (0.075 seconds)
+0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> No rows affected (1.514 seconds)
+0: jdbc:hive2://localhost:10000> . . . . . . . . . . . . . . . .> . . . . . . . . . . . . . . . .> . . . . . . . . . . . . . . . .> WARNING: Hive-on-MR is deprecated in Hive 2 and may not be available in the future versions. Consider using a different execution engine (i.e. spark, tez) or using Hive 1.X releases.
+No rows affected (15.921 seconds)
+0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> +--------+------+
 |  _c0   | _c1  |
 +--------+------+
 | TRUOC  | 249  |
 +--------+------+
-null                                                   null+-------------------+-----------------------+----------------------+-------------------------------------+-------------------------------+---------------------------+-----------------------------+
+1 row selected (0.242 seconds)
+0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> . . . . . . . . . . . . . . . .> WARNING: Hive-on-MR is deprecated in Hive 2 and may not be available in the future versions. Consider using a different execution engine (i.e. spark, tez) or using Hive 1.X releases.
+No rows affected (18.25 seconds)
+0: jdbc:hive2://localhost:10000> +-------------------+-----------------------+----------------------+-------------------------------------+-------------------------------+---------------------------+-----------------------------+
 | products_crud.id  | products_crud.source  | products_crud.brand  |      products_crud.clean_name       | products_crud.original_price  | products_crud.sale_price  | products_crud.discount_pct  |
 +-------------------+-----------------------+----------------------+-------------------------------------+-------------------------------+---------------------------+-----------------------------+
 | 99999             | TGDD                  | Samsung              | Samsung Galaxy Demo CRUD 8GB/256GB  | 10000000                      | 9000000                   | 10.0                        |
 +-------------------+-----------------------+----------------------+-------------------------------------+-------------------------------+---------------------------+-----------------------------+
-null                                                   null+-------------+--------+-----------+
+1 row selected (0.178 seconds)
+0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> . . . . . . . . . . . . . . . .> WARNING: Hive-on-MR is deprecated in Hive 2 and may not be available in the future versions. Consider using a different execution engine (i.e. spark, tez) or using Hive 1.X releases.
++-------------+--------+-----------+
 |   source    | so_sp  |  gia_tb   |
 +-------------+--------+-----------+
 | CellphoneS  | 109    | 20989357  |
 | FPTShop     | 50     | 21419000  |
 | TGDD        | 91     | 13727032  |
 +-------------+--------+-----------+
-null                                                   null+-------------------+-----------------------+----------------------+-------------------------------------+-------------------------------+---------------------------+-----------------------------+
+3 rows selected (24.597 seconds)
+0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> . . . . . . . . . . . . . . . .> . . . . . . . . . . . . . . . .> . . . . . . . . . . . . . . . .> . . . . . . . . . . . . . . . .> WARNING: Hive-on-MR is deprecated in Hive 2 and may not be available in the future versions. Consider using a different execution engine (i.e. spark, tez) or using Hive 1.X releases.
+No rows affected (20.104 seconds)
+0: jdbc:hive2://localhost:10000> +-------------------+-----------------------+----------------------+-------------------------------------+-------------------------------+---------------------------+-----------------------------+
 | products_crud.id  | products_crud.source  | products_crud.brand  |      products_crud.clean_name       | products_crud.original_price  | products_crud.sale_price  | products_crud.discount_pct  |
 +-------------------+-----------------------+----------------------+-------------------------------------+-------------------------------+---------------------------+-----------------------------+
 | 99999             | TGDD                  | Samsung              | Samsung Galaxy Demo CRUD 8GB/256GB  | 10000000                      | 8500000                   | 15.0                        |
 +-------------------+-----------------------+----------------------+-------------------------------------+-------------------------------+---------------------------+-----------------------------+
-+------+------+
+1 row selected (0.155 seconds)
+0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> . . . . . . . . . . . . . . . .> WARNING: Hive-on-MR is deprecated in Hive 2 and may not be available in the future versions. Consider using a different execution engine (i.e. spark, tez) or using Hive 1.X releases.
+No rows affected (19.693 seconds)
+0: jdbc:hive2://localhost:10000> +------+------+
 | _c0  | _c1  |
 +------+------+
 | SAU  | 249  |
 +------+------+
-null                                                   null
+1 row selected (0.158 seconds)
+0: jdbc:hive2://localhost:10000> 0: jdbc:hive2://localhost:10000> Closing: 0: jdbc:hive2://localhost:10000

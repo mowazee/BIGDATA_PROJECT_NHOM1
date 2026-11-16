@@ -1,0 +1,892 @@
+▶ Cài python3 cho namenode/nodemanager (nếu thiếu)
+=== namenode ===
+da co: Python 3.5.3
+=== nodemanager ===
+da co: Python 3.5.3
+✔ Xong: Cài python3 cho namenode/nodemanager (nếu thiếu)
+▶ Chạy MapReduce trên YARN: MR1, MR2, MR3, MR4, MR5, MR6, MR7, MR8, MR9
+================ DANG CHAY MR1 ================
+packageJobJar: [/tmp/hadoop-unjar5256411259036825324/] [] /tmp/streamjob8499520429910754468.jar tmpDir=null
+2026-11-15 14:45:19,415 INFO client.RMProxy: Connecting to ResourceManager at resourcemanager/172.18.0.8:8032
+2026-11-15 14:45:20,439 INFO client.RMProxy: Connecting to ResourceManager at resourcemanager/172.18.0.8:8032
+2026-11-15 14:45:21,258 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/root/.staging/job_1794752381422_0011
+2026-11-15 14:45:22,726 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-11-15 14:45:23,226 INFO mapreduce.JobSubmitter: number of splits:2
+2026-11-15 14:45:23,973 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1794752381422_0011
+2026-11-15 14:45:23,973 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-15 14:45:24,672 INFO conf.Configuration: resource-types.xml not found
+2026-11-15 14:45:24,681 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-11-15 14:45:24,907 INFO impl.YarnClientImpl: Submitted application application_1794752381422_0011
+2026-11-15 14:45:25,077 INFO mapreduce.Job: The url to track the job: http://resourcemanager:8088/proxy/application_1794752381422_0011/
+2026-11-15 14:45:25,087 INFO mapreduce.Job: Running job: job_1794752381422_0011
+2026-11-15 14:46:00,648 INFO mapreduce.Job: Job job_1794752381422_0011 running in uber mode : false
+2026-11-15 14:46:00,650 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-15 14:46:08,871 INFO mapreduce.Job:  map 50% reduce 0%
+2026-11-15 14:46:09,875 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-15 14:46:20,019 INFO mapreduce.Job:  map 100% reduce 100%
+2026-11-15 14:46:22,080 INFO mapreduce.Job: Job job_1794752381422_0011 completed successfully
+2026-11-15 14:46:22,351 INFO mapreduce.Job: Counters: 54
+	File System Counters
+		FILE: Number of bytes read=692
+		FILE: Number of bytes written=695961
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=178779
+		HDFS: Number of bytes written=535
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters
+		Launched map tasks=2
+		Launched reduce tasks=1
+		Rack-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=13091
+		Total time spent by all reduces in occupied slots (ms)=8640
+		Total time spent by all map tasks (ms)=13091
+		Total time spent by all reduce tasks (ms)=8640
+		Total vcore-milliseconds taken by all map tasks=13091
+		Total vcore-milliseconds taken by all reduce tasks=8640
+		Total megabyte-milliseconds taken by all map tasks=13405184
+		Total megabyte-milliseconds taken by all reduce tasks=8847360
+	Map-Reduce Framework
+		Map input records=1144
+		Map output records=1144
+		Map output bytes=18841
+		Map output materialized bytes=698
+		Input split bytes=242
+		Combine input records=1144
+		Combine output records=36
+		Reduce input groups=32
+		Reduce shuffle bytes=698
+		Reduce input records=36
+		Reduce output records=32
+		Spilled Records=72
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=352
+		CPU time spent (ms)=5360
+		Physical memory (bytes) snapshot=793845760
+		Virtual memory (bytes) snapshot=8014036992
+		Total committed heap usage (bytes)=838860800
+		Peak Map Physical memory (bytes)=303165440
+		Peak Map Virtual memory (bytes)=2673790976
+		Peak Reduce Physical memory (bytes)=192344064
+		Peak Reduce Virtual memory (bytes)=2673786880
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters
+		Bytes Read=178537
+	File Output Format Counters
+		Bytes Written=535
+2026-11-15 14:46:22,352 INFO streaming.StreamJob: Output directory: /user/root/mr_output_1
+---------------- KET QUA MR1 ----------------
+CellphoneS_Apple	149
+CellphoneS_HONOR	8
+CellphoneS_Nubia	10
+CellphoneS_OPPO	21
+CellphoneS_Other	6
+CellphoneS_Samsung	109
+CellphoneS_Sony	7
+CellphoneS_Tecno	11
+CellphoneS_Xiaomi	74
+FPTShop_Apple	106
+FPTShop_Benco	2
+FPTShop_HONOR	40
+FPTShop_Itel	2
+FPTShop_Masstel	5
+FPTShop_Nokia	8
+FPTShop_OPPO	36
+FPTShop_Other	4
+FPTShop_Samsung	50
+FPTShop_Tecno	5
+FPTShop_Xiaomi	47
+================ DANG CHAY MR2 ================
+packageJobJar: [/tmp/hadoop-unjar4976946842979564092/] [] /tmp/streamjob8721065471425728720.jar tmpDir=null
+2026-11-15 14:46:39,636 INFO client.RMProxy: Connecting to ResourceManager at resourcemanager/172.18.0.8:8032
+2026-11-15 14:46:40,258 INFO client.RMProxy: Connecting to ResourceManager at resourcemanager/172.18.0.8:8032
+2026-11-15 14:46:40,860 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/root/.staging/job_1794752381422_0013
+2026-11-15 14:46:41,672 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-11-15 14:46:41,811 INFO mapreduce.JobSubmitter: number of splits:2
+2026-11-15 14:46:42,582 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1794752381422_0013
+2026-11-15 14:46:42,582 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-15 14:46:43,147 INFO conf.Configuration: resource-types.xml not found
+2026-11-15 14:46:43,148 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-11-15 14:46:43,317 INFO impl.YarnClientImpl: Submitted application application_1794752381422_0013
+2026-11-15 14:46:43,430 INFO mapreduce.Job: The url to track the job: http://resourcemanager:8088/proxy/application_1794752381422_0013/
+2026-11-15 14:46:43,434 INFO mapreduce.Job: Running job: job_1794752381422_0013
+2026-11-15 14:47:21,909 INFO mapreduce.Job: Job job_1794752381422_0013 running in uber mode : false
+2026-11-15 14:47:21,912 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-15 14:47:30,080 INFO mapreduce.Job:  map 50% reduce 0%
+2026-11-15 14:47:31,091 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-15 14:47:37,148 INFO mapreduce.Job:  map 100% reduce 100%
+2026-11-15 14:47:37,168 INFO mapreduce.Job: Job job_1794752381422_0013 completed successfully
+2026-11-15 14:47:37,359 INFO mapreduce.Job: Counters: 54
+	File System Counters
+		FILE: Number of bytes read=26503
+		FILE: Number of bytes written=746482
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=178779
+		HDFS: Number of bytes written=1147
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters
+		Launched map tasks=2
+		Launched reduce tasks=1
+		Rack-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=10503
+		Total time spent by all reduces in occupied slots (ms)=4360
+		Total time spent by all map tasks (ms)=10503
+		Total time spent by all reduce tasks (ms)=4360
+		Total vcore-milliseconds taken by all map tasks=10503
+		Total vcore-milliseconds taken by all reduce tasks=4360
+		Total megabyte-milliseconds taken by all map tasks=10755072
+		Total megabyte-milliseconds taken by all reduce tasks=4464640
+	Map-Reduce Framework
+		Map input records=1144
+		Map output records=1144
+		Map output bytes=24209
+		Map output materialized bytes=26509
+		Input split bytes=242
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=16
+		Reduce shuffle bytes=26509
+		Reduce input records=1144
+		Reduce output records=16
+		Spilled Records=2288
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=291
+		CPU time spent (ms)=3900
+		Physical memory (bytes) snapshot=843714560
+		Virtual memory (bytes) snapshot=8010641408
+		Total committed heap usage (bytes)=915931136
+		Peak Map Physical memory (bytes)=312479744
+		Peak Map Virtual memory (bytes)=2668589056
+		Peak Reduce Physical memory (bytes)=219910144
+		Peak Reduce Virtual memory (bytes)=2674606080
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters
+		Bytes Read=178537
+	File Output Format Counters
+		Bytes Written=1147
+2026-11-15 14:47:37,360 INFO streaming.StreamJob: Output directory: /user/root/mr_output_2
+---------------- KET QUA MR2 ----------------
+Phone_Apple	So_Luong:335 | Min:13.490.000 | Max:103.990.000 | TB:39.736.268
+Phone_Benco	So_Luong:2 | Min:3.190.000 | Max:3.190.000 | TB:3.190.000
+Phone_HONOR	So_Luong:57 | Min:2.620.000 | Max:33.990.000 | TB:10.425.789
+Phone_Itel	So_Luong:2 | Min:3.490.000 | Max:3.490.000 | TB:3.490.000
+Phone_Masstel	So_Luong:5 | Min:600.000 | Max:800.000 | TB:680.000
+Phone_Motorola	So_Luong:32 | Min:2.420.000 | Max:18.000.000 | TB:6.536.875
+Phone_Nokia	So_Luong:9 | Min:600.000 | Max:1.100.000 | TB:801.111
+Phone_Nubia	So_Luong:28 | Min:2.290.000 | Max:9.790.000 | TB:4.977.142
+Phone_OPPO	So_Luong:105 | Min:3.300.000 | Max:64.990.000 | TB:16.202.095
+Phone_Other	So_Luong:23 | Min:500.000 | Max:12.310.000 | TB:7.353.312
+Phone_Realme	So_Luong:37 | Min:2.610.000 | Max:13.350.000 | TB:5.430.270
+Phone_Samsung	So_Luong:249 | Min:2.590.000 | Max:60.590.000 | TB:18.469.678
+Phone_Sony	So_Luong:7 | Min:23.990.000 | Max:36.990.000 | TB:31.418.571
+Phone_Tecno	So_Luong:22 | Min:3.260.000 | Max:9.390.000 | TB:5.638.181
+Phone_Vivo	So_Luong:37 | Min:3.140.000 | Max:36.990.000 | TB:9.109.189
+Phone_Xiaomi	So_Luong:194 | Min:2.810.000 | Max:39.990.000 | TB:10.099.381
+================ DANG CHAY MR3 ================
+packageJobJar: [/tmp/hadoop-unjar8552052135777491861/] [] /tmp/streamjob5672224364320425512.jar tmpDir=null
+2026-11-15 14:47:48,261 INFO client.RMProxy: Connecting to ResourceManager at resourcemanager/172.18.0.8:8032
+2026-11-15 14:47:48,776 INFO client.RMProxy: Connecting to ResourceManager at resourcemanager/172.18.0.8:8032
+2026-11-15 14:47:49,191 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/root/.staging/job_1794752381422_0015
+2026-11-15 14:47:49,984 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-11-15 14:47:50,104 INFO mapreduce.JobSubmitter: number of splits:2
+2026-11-15 14:47:50,456 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1794752381422_0015
+2026-11-15 14:47:50,456 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-15 14:47:50,975 INFO conf.Configuration: resource-types.xml not found
+2026-11-15 14:47:50,979 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-11-15 14:47:51,261 INFO impl.YarnClientImpl: Submitted application application_1794752381422_0015
+2026-11-15 14:47:51,466 INFO mapreduce.Job: The url to track the job: http://resourcemanager:8088/proxy/application_1794752381422_0015/
+2026-11-15 14:47:51,471 INFO mapreduce.Job: Running job: job_1794752381422_0015
+2026-11-15 14:48:43,162 INFO mapreduce.Job: Job job_1794752381422_0015 running in uber mode : false
+2026-11-15 14:48:43,164 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-15 14:48:53,381 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-15 14:49:00,460 INFO mapreduce.Job:  map 100% reduce 100%
+2026-11-15 14:49:01,487 INFO mapreduce.Job: Job job_1794752381422_0015 completed successfully
+2026-11-15 14:49:01,663 INFO mapreduce.Job: Counters: 54
+	File System Counters
+		FILE: Number of bytes read=17349
+		FILE: Number of bytes written=728174
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=178779
+		HDFS: Number of bytes written=270
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters
+		Launched map tasks=2
+		Launched reduce tasks=1
+		Rack-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=14039
+		Total time spent by all reduces in occupied slots (ms)=4402
+		Total time spent by all map tasks (ms)=14039
+		Total time spent by all reduce tasks (ms)=4402
+		Total vcore-milliseconds taken by all map tasks=14039
+		Total vcore-milliseconds taken by all reduce tasks=4402
+		Total megabyte-milliseconds taken by all map tasks=14375936
+		Total megabyte-milliseconds taken by all reduce tasks=4507648
+	Map-Reduce Framework
+		Map input records=1144
+		Map output records=1144
+		Map output bytes=15055
+		Map output materialized bytes=17355
+		Input split bytes=242
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=3
+		Reduce shuffle bytes=17355
+		Reduce input records=1144
+		Reduce output records=3
+		Spilled Records=2288
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=342
+		CPU time spent (ms)=3990
+		Physical memory (bytes) snapshot=797196288
+		Virtual memory (bytes) snapshot=8008921088
+		Total committed heap usage (bytes)=837812224
+		Peak Map Physical memory (bytes)=301084672
+		Peak Map Virtual memory (bytes)=2668216320
+		Peak Reduce Physical memory (bytes)=197742592
+		Peak Reduce Virtual memory (bytes)=2673897472
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters
+		Bytes Read=178537
+	File Output Format Counters
+		Bytes Written=270
+2026-11-15 14:49:01,664 INFO streaming.StreamJob: Output directory: /user/root/mr_output_3
+---------------- KET QUA MR3 ----------------
+CellphoneS	So_SP:395 | Dang_Giam_Gia:347 (87.8%) | Giam_TB:13.78% | Giam_TB_SP_Co_Giam:15.68%
+FPTShop	So_SP:305 | Dang_Giam_Gia:179 (58.7%) | Giam_TB:7.2% | Giam_TB_SP_Co_Giam:12.27%
+TGDD	So_SP:444 | Dang_Giam_Gia:399 (89.9%) | Giam_TB:23.0% | Giam_TB_SP_Co_Giam:25.59%
+================ DANG CHAY MR4 ================
+packageJobJar: [/tmp/hadoop-unjar3587270705710511648/] [] /tmp/streamjob6084913988505654669.jar tmpDir=null
+2026-11-15 14:49:15,077 INFO client.RMProxy: Connecting to ResourceManager at resourcemanager/172.18.0.8:8032
+2026-11-15 14:49:15,900 INFO client.RMProxy: Connecting to ResourceManager at resourcemanager/172.18.0.8:8032
+2026-11-15 14:49:16,668 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/root/.staging/job_1794752381422_0017
+2026-11-15 14:49:18,263 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-11-15 14:49:18,437 INFO mapreduce.JobSubmitter: number of splits:2
+2026-11-15 14:49:18,952 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1794752381422_0017
+2026-11-15 14:49:18,952 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-15 14:49:19,845 INFO conf.Configuration: resource-types.xml not found
+2026-11-15 14:49:19,848 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-11-15 14:49:20,148 INFO impl.YarnClientImpl: Submitted application application_1794752381422_0017
+2026-11-15 14:49:20,377 INFO mapreduce.Job: The url to track the job: http://resourcemanager:8088/proxy/application_1794752381422_0017/
+2026-11-15 14:49:20,382 INFO mapreduce.Job: Running job: job_1794752381422_0017
+2026-11-15 14:50:14,402 INFO mapreduce.Job: Job job_1794752381422_0017 running in uber mode : false
+2026-11-15 14:50:14,404 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-15 14:50:26,760 INFO mapreduce.Job:  map 50% reduce 0%
+2026-11-15 14:50:27,775 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-15 14:50:35,915 INFO mapreduce.Job:  map 100% reduce 100%
+2026-11-15 14:50:36,955 INFO mapreduce.Job: Job job_1794752381422_0017 completed successfully
+2026-11-15 14:50:37,312 INFO mapreduce.Job: Counters: 54
+	File System Counters
+		FILE: Number of bytes read=211
+		FILE: Number of bytes written=694999
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=178779
+		HDFS: Number of bytes written=95
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters
+		Launched map tasks=2
+		Launched reduce tasks=1
+		Rack-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=16958
+		Total time spent by all reduces in occupied slots (ms)=6781
+		Total time spent by all map tasks (ms)=16958
+		Total time spent by all reduce tasks (ms)=6781
+		Total vcore-milliseconds taken by all map tasks=16958
+		Total vcore-milliseconds taken by all reduce tasks=6781
+		Total megabyte-milliseconds taken by all map tasks=17364992
+		Total megabyte-milliseconds taken by all reduce tasks=6943744
+	Map-Reduce Framework
+		Map input records=1144
+		Map output records=1144
+		Map output bytes=24217
+		Map output materialized bytes=217
+		Input split bytes=242
+		Combine input records=1144
+		Combine output records=8
+		Reduce input groups=4
+		Reduce shuffle bytes=217
+		Reduce input records=8
+		Reduce output records=4
+		Spilled Records=16
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=353
+		CPU time spent (ms)=6050
+		Physical memory (bytes) snapshot=791752704
+		Virtual memory (bytes) snapshot=8010657792
+		Total committed heap usage (bytes)=842530816
+		Peak Map Physical memory (bytes)=300425216
+		Peak Map Virtual memory (bytes)=2669113344
+		Peak Reduce Physical memory (bytes)=192733184
+		Peak Reduce Virtual memory (bytes)=2673967104
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters
+		Bytes Read=178537
+	File Output Format Counters
+		Bytes Written=95
+2026-11-15 14:50:37,312 INFO streaming.StreamJob: Output directory: /user/root/mr_output_4
+---------------- KET QUA MR4 ----------------
+1_Gia_Re_(<7Tr)	317
+2_Tam_Trung_(7-15Tr)	263
+3_Can_Cao_Cap_(15-25Tr)	197
+4_Cao_Cap_(>25Tr)	367
+================ DANG CHAY MR5 ================
+packageJobJar: [/tmp/hadoop-unjar6591428968304332109/] [] /tmp/streamjob6865267264033914282.jar tmpDir=null
+2026-11-15 14:50:57,683 INFO client.RMProxy: Connecting to ResourceManager at resourcemanager/172.18.0.8:8032
+2026-11-15 14:50:58,697 INFO client.RMProxy: Connecting to ResourceManager at resourcemanager/172.18.0.8:8032
+2026-11-15 14:50:59,727 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/root/.staging/job_1794752381422_0019
+2026-11-15 14:51:01,421 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-11-15 14:51:01,656 INFO mapreduce.JobSubmitter: number of splits:2
+2026-11-15 14:51:02,250 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1794752381422_0019
+2026-11-15 14:51:02,251 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-15 14:51:03,116 INFO conf.Configuration: resource-types.xml not found
+2026-11-15 14:51:03,126 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-11-15 14:51:03,514 INFO impl.YarnClientImpl: Submitted application application_1794752381422_0019
+2026-11-15 14:51:03,770 INFO mapreduce.Job: The url to track the job: http://resourcemanager:8088/proxy/application_1794752381422_0019/
+2026-11-15 14:51:03,784 INFO mapreduce.Job: Running job: job_1794752381422_0019
+2026-11-15 14:51:52,644 INFO mapreduce.Job: Job job_1794752381422_0019 running in uber mode : false
+2026-11-15 14:51:52,646 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-15 14:52:07,209 INFO mapreduce.Job:  map 50% reduce 0%
+2026-11-15 14:52:08,223 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-15 14:52:18,829 INFO mapreduce.Job:  map 100% reduce 100%
+2026-11-15 14:52:18,860 INFO mapreduce.Job: Job job_1794752381422_0019 completed successfully
+2026-11-15 14:52:19,211 INFO mapreduce.Job: Counters: 54
+	File System Counters
+		FILE: Number of bytes read=54318
+		FILE: Number of bytes written=802112
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=178779
+		HDFS: Number of bytes written=9517
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters
+		Launched map tasks=2
+		Launched reduce tasks=1
+		Rack-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=20958
+		Total time spent by all reduces in occupied slots (ms)=9159
+		Total time spent by all map tasks (ms)=20958
+		Total time spent by all reduce tasks (ms)=9159
+		Total vcore-milliseconds taken by all map tasks=20958
+		Total vcore-milliseconds taken by all reduce tasks=9159
+		Total megabyte-milliseconds taken by all map tasks=21460992
+		Total megabyte-milliseconds taken by all reduce tasks=9378816
+	Map-Reduce Framework
+		Map input records=1144
+		Map output records=1144
+		Map output bytes=52024
+		Map output materialized bytes=54324
+		Input split bytes=242
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=254
+		Reduce shuffle bytes=54324
+		Reduce input records=1144
+		Reduce output records=78
+		Spilled Records=2288
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=2654
+		CPU time spent (ms)=26250
+		Physical memory (bytes) snapshot=962416640
+		Virtual memory (bytes) snapshot=8009908224
+		Total committed heap usage (bytes)=1035993088
+		Peak Map Physical memory (bytes)=445550592
+		Peak Map Virtual memory (bytes)=2668433408
+		Peak Reduce Physical memory (bytes)=216657920
+		Peak Reduce Virtual memory (bytes)=2673217536
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters
+		Bytes Read=178537
+	File Output Format Counters
+		Bytes Written=9517
+2026-11-15 14:52:19,212 INFO streaming.StreamJob: Output directory: /user/root/mr_output_5
+---------------- KET QUA MR5 ----------------
+Apple|iphone 15|128GB	Bang_Gia | Chenh_Lech:0 | CellphoneS=21.490.000, TGDD=21.490.000
+Apple|iphone 15|256GB	Re_Nhat:TGDD | Dat_Nhat:CellphoneS | Chenh_Lech:500.000 | CellphoneS=24.990.000, TGDD=24.490.000
+Apple|iphone 16 plus|128GB	Re_Nhat:CellphoneS/TGDD | Dat_Nhat:FPTShop | Chenh_Lech:2.000.000 | CellphoneS=24.990.000, FPTShop=26.990.000, TGDD=24.990.000
+Apple|iphone 16 plus|256GB	Re_Nhat:CellphoneS | Dat_Nhat:FPTShop | Chenh_Lech:2.100.000 | CellphoneS=27.890.000, FPTShop=29.990.000, TGDD=27.990.000
+Apple|iphone 16 plus|512GB	Bang_Gia | Chenh_Lech:0 | CellphoneS=28.990.000, FPTShop=28.990.000
+Apple|iphone 16|128GB	Re_Nhat:FPTShop/TGDD | Dat_Nhat:CellphoneS | Chenh_Lech:500.000 | CellphoneS=24.990.000, FPTShop=24.490.000, TGDD=24.490.000
+Apple|iphone 16|512GB	Re_Nhat:CellphoneS | Dat_Nhat:FPTShop | Chenh_Lech:1.000.000 | CellphoneS=26.990.000, FPTShop=27.990.000
+Apple|iphone 17 pro max|1024GB	Bang_Gia | Chenh_Lech:0 | FPTShop=47.990.000, TGDD=47.990.000
+Apple|iphone 17 pro max|2048GB	Bang_Gia | Chenh_Lech:0 | FPTShop=60.990.000, TGDD=60.990.000
+Apple|iphone 17 pro max|256GB	Re_Nhat:TGDD | Dat_Nhat:FPTShop | Chenh_Lech:2.890.000 | FPTShop=34.990.000, TGDD=32.100.000
+Apple|iphone 17 pro max|512GB	Re_Nhat:TGDD | Dat_Nhat:FPTShop | Chenh_Lech:5.220.000 | FPTShop=41.490.000, TGDD=36.270.000
+Apple|iphone 17 pro|1024GB	Re_Nhat:CellphoneS | Dat_Nhat:FPTShop/TGDD | Chenh_Lech:300.000 | CellphoneS=44.690.000, FPTShop=44.990.000, TGDD=44.990.000
+Apple|iphone 17 pro|256GB	Re_Nhat:TGDD | Dat_Nhat:CellphoneS/FPTShop | Chenh_Lech:2.690.000 | CellphoneS=31.990.000, FPTShop=31.990.000, TGDD=29.300.000
+Apple|iphone 17 pro|512GB	Bang_Gia | Chenh_Lech:0 | CellphoneS=38.490.000, FPTShop=38.490.000, TGDD=38.490.000
+Apple|iphone 17e|256GB	Re_Nhat:CellphoneS/FPTShop | Dat_Nhat:TGDD | Chenh_Lech:1.000.000 | CellphoneS=20.990.000, FPTShop=20.990.000, TGDD=21.990.000
+Apple|iphone 17e|512GB	Bang_Gia | Chenh_Lech:0 | CellphoneS=26.990.000, TGDD=26.990.000
+Apple|iphone 17|256GB	Bang_Gia | Chenh_Lech:0 | CellphoneS=28.490.000, FPTShop=28.490.000, TGDD=28.490.000
+Apple|iphone 17|512GB	Bang_Gia | Chenh_Lech:0 | CellphoneS=33.990.000, FPTShop=33.990.000, TGDD=33.990.000
+Apple|iphone 18 pro max|1024GB	Bang_Gia | Chenh_Lech:0 | CellphoneS=61.490.000, FPTShop=61.490.000, TGDD=61.490.000
+Apple|iphone 18 pro max|2048GB	Bang_Gia | Chenh_Lech:0 | CellphoneS=80.990.000, FPTShop=80.990.000, TGDD=80.990.000
+================ DANG CHAY MR6 ================
+packageJobJar: [/tmp/hadoop-unjar6188033410560986717/] [] /tmp/streamjob6849124242322443061.jar tmpDir=null
+2026-11-15 14:52:36,767 INFO client.RMProxy: Connecting to ResourceManager at resourcemanager/172.18.0.8:8032
+2026-11-15 14:52:38,452 INFO client.RMProxy: Connecting to ResourceManager at resourcemanager/172.18.0.8:8032
+2026-11-15 14:52:39,734 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/root/.staging/job_1794752381422_0021
+2026-11-15 14:52:41,017 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-11-15 14:52:41,160 INFO mapreduce.JobSubmitter: number of splits:2
+2026-11-15 14:52:41,742 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1794752381422_0021
+2026-11-15 14:52:41,743 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-15 14:52:42,692 INFO conf.Configuration: resource-types.xml not found
+2026-11-15 14:52:42,693 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-11-15 14:52:43,086 INFO impl.YarnClientImpl: Submitted application application_1794752381422_0021
+2026-11-15 14:52:43,432 INFO mapreduce.Job: The url to track the job: http://resourcemanager:8088/proxy/application_1794752381422_0021/
+2026-11-15 14:52:43,441 INFO mapreduce.Job: Running job: job_1794752381422_0021
+2026-11-15 14:53:48,957 INFO mapreduce.Job: Job job_1794752381422_0021 running in uber mode : false
+2026-11-15 14:53:48,962 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-15 14:54:07,827 INFO mapreduce.Job:  map 50% reduce 0%
+2026-11-15 14:54:08,855 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-15 14:54:20,077 INFO mapreduce.Job:  map 100% reduce 100%
+2026-11-15 14:54:22,136 INFO mapreduce.Job: Job job_1794752381422_0021 completed successfully
+2026-11-15 14:54:22,513 INFO mapreduce.Job: Counters: 54
+	File System Counters
+		FILE: Number of bytes read=23116
+		FILE: Number of bytes written=739708
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=178779
+		HDFS: Number of bytes written=720
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters
+		Launched map tasks=2
+		Launched reduce tasks=1
+		Rack-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=27680
+		Total time spent by all reduces in occupied slots (ms)=9769
+		Total time spent by all map tasks (ms)=27680
+		Total time spent by all reduce tasks (ms)=9769
+		Total vcore-milliseconds taken by all map tasks=27680
+		Total vcore-milliseconds taken by all reduce tasks=9769
+		Total megabyte-milliseconds taken by all map tasks=28344320
+		Total megabyte-milliseconds taken by all reduce tasks=10003456
+	Map-Reduce Framework
+		Map input records=1144
+		Map output records=1104
+		Map output bytes=20902
+		Map output materialized bytes=23122
+		Input split bytes=242
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=17
+		Reduce shuffle bytes=23122
+		Reduce input records=1104
+		Reduce output records=17
+		Spilled Records=2208
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=1542
+		CPU time spent (ms)=7160
+		Physical memory (bytes) snapshot=821915648
+		Virtual memory (bytes) snapshot=8010301440
+		Total committed heap usage (bytes)=892338176
+		Peak Map Physical memory (bytes)=304345088
+		Peak Map Virtual memory (bytes)=2668634112
+		Peak Reduce Physical memory (bytes)=220790784
+		Peak Reduce Virtual memory (bytes)=2675064832
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters
+		Bytes Read=178537
+	File Output Format Counters
+		Bytes Written=720
+2026-11-15 14:54:22,514 INFO streaming.StreamJob: Output directory: /user/root/mr_output_6
+---------------- KET QUA MR6 ----------------
+12GB_1024GB	So_Luong:30 | Gia_TB:39.982.000
+12GB_2048GB	So_Luong:6 | Gia_TB:60.990.000
+12GB_256GB	So_Luong:173 | Gia_TB:20.106.069
+12GB_512GB	So_Luong:93 | Gia_TB:28.353.440
+16GB_1024GB	So_Luong:15 | Gia_TB:42.363.333
+16GB_512GB	So_Luong:22 | Gia_TB:33.930.000
+3GB_64GB	So_Luong:11 | Gia_TB:3.243.636
+4GB_128GB	So_Luong:96 | Gia_TB:4.831.458
+4GB_256GB	So_Luong:7 | Gia_TB:15.225.714
+4GB_64GB	So_Luong:53 | Gia_TB:3.584.150
+6GB_128GB	So_Luong:77 | Gia_TB:8.119.610
+6GB_256GB	So_Luong:40 | Gia_TB:12.575.250
+8GB_1024GB	So_Luong:32 | Gia_TB:60.911.875
+8GB_128GB	So_Luong:135 | Gia_TB:12.115.481
+8GB_2048GB	So_Luong:28 | Gia_TB:82.775.714
+8GB_256GB	So_Luong:210 | Gia_TB:17.221.190
+8GB_512GB	So_Luong:76 | Gia_TB:35.557.894
+================ DANG CHAY MR7 ================
+packageJobJar: [/tmp/hadoop-unjar5524390643525640988/] [] /tmp/streamjob7659489166072531398.jar tmpDir=null
+2026-11-15 14:54:37,625 INFO client.RMProxy: Connecting to ResourceManager at resourcemanager/172.18.0.8:8032
+2026-11-15 14:54:38,146 INFO client.RMProxy: Connecting to ResourceManager at resourcemanager/172.18.0.8:8032
+2026-11-15 14:54:38,576 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/root/.staging/job_1794752381422_0022
+2026-11-15 14:54:39,220 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-11-15 14:54:39,317 INFO mapreduce.JobSubmitter: number of splits:2
+2026-11-15 14:54:39,573 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1794752381422_0022
+2026-11-15 14:54:39,573 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-15 14:54:40,257 INFO conf.Configuration: resource-types.xml not found
+2026-11-15 14:54:40,259 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-11-15 14:54:40,432 INFO impl.YarnClientImpl: Submitted application application_1794752381422_0022
+2026-11-15 14:54:40,535 INFO mapreduce.Job: The url to track the job: http://resourcemanager:8088/proxy/application_1794752381422_0022/
+2026-11-15 14:54:40,539 INFO mapreduce.Job: Running job: job_1794752381422_0022
+2026-11-15 14:54:51,749 INFO mapreduce.Job: Job job_1794752381422_0022 running in uber mode : false
+2026-11-15 14:54:51,751 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-15 14:55:09,194 INFO mapreduce.Job:  map 50% reduce 0%
+2026-11-15 14:55:10,208 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-15 14:55:18,321 INFO mapreduce.Job:  map 100% reduce 100%
+2026-11-15 14:55:20,358 INFO mapreduce.Job: Job job_1794752381422_0022 completed successfully
+2026-11-15 14:55:20,646 INFO mapreduce.Job: Counters: 55
+	File System Counters
+		FILE: Number of bytes read=17530
+		FILE: Number of bytes written=728536
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=178779
+		HDFS: Number of bytes written=1445
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters
+		Killed map tasks=1
+		Launched map tasks=2
+		Launched reduce tasks=1
+		Rack-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=28666
+		Total time spent by all reduces in occupied slots (ms)=6966
+		Total time spent by all map tasks (ms)=28666
+		Total time spent by all reduce tasks (ms)=6966
+		Total vcore-milliseconds taken by all map tasks=28666
+		Total vcore-milliseconds taken by all reduce tasks=6966
+		Total megabyte-milliseconds taken by all map tasks=29353984
+		Total megabyte-milliseconds taken by all reduce tasks=7133184
+	Map-Reduce Framework
+		Map input records=1144
+		Map output records=1144
+		Map output bytes=15236
+		Map output materialized bytes=17536
+		Input split bytes=242
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=16
+		Reduce shuffle bytes=17536
+		Reduce input records=1144
+		Reduce output records=16
+		Spilled Records=2288
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=868
+		CPU time spent (ms)=7310
+		Physical memory (bytes) snapshot=807374848
+		Virtual memory (bytes) snapshot=8009310208
+		Total committed heap usage (bytes)=891813888
+		Peak Map Physical memory (bytes)=306511872
+		Peak Map Virtual memory (bytes)=2668011520
+		Peak Reduce Physical memory (bytes)=198254592
+		Peak Reduce Virtual memory (bytes)=2674376704
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters
+		Bytes Read=178537
+	File Output Format Counters
+		Bytes Written=1445
+2026-11-15 14:55:20,647 INFO streaming.StreamJob: Output directory: /user/root/mr_output_7
+---------------- KET QUA MR7 ----------------
+Apple	So_SP:335 | SP_Co_Danh_Gia:284 | Sao_TB:4.95 | Sao_TB_Trong_So:4.99 | Tong_Luot_DG:106566
+Benco	So_SP:2 | SP_Co_Danh_Gia:2 | Sao_TB:4.5 | Sao_TB_Trong_So:4.5 | Tong_Luot_DG:44
+HONOR	So_SP:57 | SP_Co_Danh_Gia:49 | Sao_TB:4.98 | Sao_TB_Trong_So:5.0 | Tong_Luot_DG:22673
+Itel	So_SP:2 | SP_Co_Danh_Gia:2 | Sao_TB:5.0 | Sao_TB_Trong_So:5.0 | Tong_Luot_DG:2
+Masstel	So_SP:5 | SP_Co_Danh_Gia:5 | Sao_TB:5.0 | Sao_TB_Trong_So:5.0 | Tong_Luot_DG:597
+Motorola	So_SP:32 | SP_Co_Danh_Gia:32 | Sao_TB:4.9 | Sao_TB_Trong_So:4.9 | Tong_Luot_DG:419
+Nokia	So_SP:9 | SP_Co_Danh_Gia:9 | Sao_TB:4.86 | Sao_TB_Trong_So:4.92 | Tong_Luot_DG:937
+Nubia	So_SP:28 | SP_Co_Danh_Gia:22 | Sao_TB:4.96 | Sao_TB_Trong_So:4.95 | Tong_Luot_DG:17
+OPPO	So_SP:105 | SP_Co_Danh_Gia:90 | Sao_TB:4.94 | Sao_TB_Trong_So:4.99 | Tong_Luot_DG:8781
+Other	So_SP:23 | SP_Co_Danh_Gia:23 | Sao_TB:4.85 | Sao_TB_Trong_So:4.79 | Tong_Luot_DG:252
+Realme	So_SP:37 | SP_Co_Danh_Gia:37 | Sao_TB:4.92 | Sao_TB_Trong_So:4.9 | Tong_Luot_DG:103
+Samsung	So_SP:249 | SP_Co_Danh_Gia:158 | Sao_TB:4.93 | Sao_TB_Trong_So:4.98 | Tong_Luot_DG:12874
+Sony	So_SP:7 | SP_Co_Danh_Gia:0 | Sao_TB:0 | Sao_TB_Trong_So:0 | Tong_Luot_DG:0
+Tecno	So_SP:22 | SP_Co_Danh_Gia:11 | Sao_TB:4.97 | Sao_TB_Trong_So:4.96 | Tong_Luot_DG:138
+Vivo	So_SP:37 | SP_Co_Danh_Gia:37 | Sao_TB:4.92 | Sao_TB_Trong_So:4.9 | Tong_Luot_DG:224
+Xiaomi	So_SP:194 | SP_Co_Danh_Gia:155 | Sao_TB:4.95 | Sao_TB_Trong_So:4.99 | Tong_Luot_DG:10307
+================ DANG CHAY MR8 ================
+packageJobJar: [/tmp/hadoop-unjar5842236105123930967/] [] /tmp/streamjob16830478304513481.jar tmpDir=null
+2026-11-15 14:55:30,433 INFO client.RMProxy: Connecting to ResourceManager at resourcemanager/172.18.0.8:8032
+2026-11-15 14:55:30,967 INFO client.RMProxy: Connecting to ResourceManager at resourcemanager/172.18.0.8:8032
+2026-11-15 14:55:31,375 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/root/.staging/job_1794752381422_0024
+2026-11-15 14:55:32,028 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-11-15 14:55:32,174 INFO mapreduce.JobSubmitter: number of splits:2
+2026-11-15 14:55:32,565 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1794752381422_0024
+2026-11-15 14:55:32,565 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-15 14:55:33,167 INFO conf.Configuration: resource-types.xml not found
+2026-11-15 14:55:33,168 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-11-15 14:55:33,386 INFO impl.YarnClientImpl: Submitted application application_1794752381422_0024
+2026-11-15 14:55:33,538 INFO mapreduce.Job: The url to track the job: http://resourcemanager:8088/proxy/application_1794752381422_0024/
+2026-11-15 14:55:33,543 INFO mapreduce.Job: Running job: job_1794752381422_0024
+2026-11-15 14:56:13,915 INFO mapreduce.Job: Job job_1794752381422_0024 running in uber mode : false
+2026-11-15 14:56:13,917 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-15 14:56:22,148 INFO mapreduce.Job:  map 50% reduce 0%
+2026-11-15 14:56:23,165 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-15 14:56:30,260 INFO mapreduce.Job:  map 100% reduce 100%
+2026-11-15 14:56:30,273 INFO mapreduce.Job: Job job_1794752381422_0024 completed successfully
+2026-11-15 14:56:30,383 INFO mapreduce.Job: Counters: 54
+	File System Counters
+		FILE: Number of bytes read=59221
+		FILE: Number of bytes written=811918
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=178779
+		HDFS: Number of bytes written=4603
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters
+		Launched map tasks=2
+		Launched reduce tasks=1
+		Rack-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=10711
+		Total time spent by all reduces in occupied slots (ms)=5019
+		Total time spent by all map tasks (ms)=10711
+		Total time spent by all reduce tasks (ms)=5019
+		Total vcore-milliseconds taken by all map tasks=10711
+		Total vcore-milliseconds taken by all reduce tasks=5019
+		Total megabyte-milliseconds taken by all map tasks=10968064
+		Total megabyte-milliseconds taken by all reduce tasks=5139456
+	Map-Reduce Framework
+		Map input records=1144
+		Map output records=925
+		Map output bytes=57365
+		Map output materialized bytes=59227
+		Input split bytes=242
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=15
+		Reduce shuffle bytes=59227
+		Reduce input records=925
+		Reduce output records=60
+		Spilled Records=1850
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=323
+		CPU time spent (ms)=4380
+		Physical memory (bytes) snapshot=813989888
+		Virtual memory (bytes) snapshot=8012558336
+		Total committed heap usage (bytes)=888668160
+		Peak Map Physical memory (bytes)=311001088
+		Peak Map Virtual memory (bytes)=2669043712
+		Peak Reduce Physical memory (bytes)=193777664
+		Peak Reduce Virtual memory (bytes)=2675261440
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters
+		Bytes Read=178537
+	File Output Format Counters
+		Bytes Written=4603
+2026-11-15 14:56:30,383 INFO streaming.StreamJob: Output directory: /user/root/mr_output_8
+---------------- KET QUA MR8 ----------------
+Apple	Top1 | Giam:13.000.000d | iPhone Air 1TB (Đen Không Gian) (CellphoneS)
+Apple	Top2 | Giam:11.900.000d | iPhone Air 256GB (Vàng Nhạt) (FPTShop)
+Apple	Top3 | Giam:9.500.000d | iPhone Air 512GB (Đen Không Gian) (CellphoneS)
+Apple	Top4 | Giam:8.600.000d | iPhone Air 256GB (Vàng Nhạt) (CellphoneS)
+Apple	Top5 | Giam:8.220.000d | iPhone 17 Pro Max 512GB (Bạc) (TGDD)
+Benco	Top1 | Giam:100.000d | Benco V91 Plus 6GB/128GB (Xám) (FPTShop)
+HONOR	Top1 | Giam:11.000.000d | Honor Magic V5 5G 16GB/512GB (Đỏ) (FPTShop)
+HONOR	Top2 | Giam:5.050.000d | HONOR X9d 5G 12GB/256GB (Đỏ) (TGDD)
+HONOR	Top3 | Giam:4.480.000d | Honor 600 Lite 8GB/256GB (Xanh lá) (TGDD)
+HONOR	Top4 | Giam:2.940.000d | Honor X7d 5G 8GB/256GB (Bạc) (TGDD)
+HONOR	Top5 | Giam:2.060.000d | Honor 600 5G 12GB/256GB (Đen) (FPTShop)
+Itel	Top1 | Giam:500.000d | Itel P55 Plus NFC 8GB/256GB (Đen) (FPTShop)
+Motorola	Top1 | Giam:11.780.000d | Motorola Razr 60 5G 8GB/256GB (Trắng - Kem) (TGDD)
+Motorola	Top2 | Giam:6.970.000d | Motorola Edge 70 8GB/256GB (Xanh ngọc) (TGDD)
+Motorola	Top3 | Giam:4.990.000d | Motorola Signature 12GB/256GB (Xanh Oliu) (TGDD)
+Motorola	Top4 | Giam:4.120.000d | Motorola Edge 60 Fusion 5G 8GB/256GB (Xanh Nước Biển) (TGDD)
+Motorola	Top5 | Giam:3.950.000d | Motorola Edge 70 Fusion 8GB/256GB (Xanh lam) (TGDD)
+Nokia	Top1 | Giam:3.390.000d | Nokia 220 4G (Đen) (TGDD)
+Nubia	Top1 | Giam:1.300.000d | Nubia Neo 5 5G 8GB/128GB (Đen) (CellphoneS)
+Nubia	Top2 | Giam:1.300.000d | Nubia Neo 5 5G 8GB/256GB (Đen) (CellphoneS)
+================ DANG CHAY MR9 ================
+packageJobJar: [/tmp/hadoop-unjar4119670252776089611/] [] /tmp/streamjob343887428578870349.jar tmpDir=null
+2026-11-15 14:56:39,114 INFO client.RMProxy: Connecting to ResourceManager at resourcemanager/172.18.0.8:8032
+2026-11-15 14:56:39,513 INFO client.RMProxy: Connecting to ResourceManager at resourcemanager/172.18.0.8:8032
+2026-11-15 14:56:40,014 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/root/.staging/job_1794752381422_0026
+2026-11-15 14:56:41,490 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-11-15 14:56:41,643 INFO mapreduce.JobSubmitter: number of splits:2
+2026-11-15 14:56:42,246 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1794752381422_0026
+2026-11-15 14:56:42,247 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-15 14:56:42,815 INFO conf.Configuration: resource-types.xml not found
+2026-11-15 14:56:42,816 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-11-15 14:56:42,932 INFO impl.YarnClientImpl: Submitted application application_1794752381422_0026
+2026-11-15 14:56:43,075 INFO mapreduce.Job: The url to track the job: http://resourcemanager:8088/proxy/application_1794752381422_0026/
+2026-11-15 14:56:43,079 INFO mapreduce.Job: Running job: job_1794752381422_0026
+2026-11-15 14:57:23,529 INFO mapreduce.Job: Job job_1794752381422_0026 running in uber mode : false
+2026-11-15 14:57:23,531 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-15 14:57:30,648 INFO mapreduce.Job:  map 50% reduce 0%
+2026-11-15 14:57:31,657 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-15 14:57:37,712 INFO mapreduce.Job:  map 100% reduce 100%
+2026-11-15 14:57:37,727 INFO mapreduce.Job: Job job_1794752381422_0026 completed successfully
+2026-11-15 14:57:37,861 INFO mapreduce.Job: Counters: 54
+	File System Counters
+		FILE: Number of bytes read=60724
+		FILE: Number of bytes written=814924
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=178779
+		HDFS: Number of bytes written=24882
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters
+		Launched map tasks=2
+		Launched reduce tasks=1
+		Rack-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=8294
+		Total time spent by all reduces in occupied slots (ms)=3845
+		Total time spent by all map tasks (ms)=8294
+		Total time spent by all reduce tasks (ms)=3845
+		Total vcore-milliseconds taken by all map tasks=8294
+		Total vcore-milliseconds taken by all reduce tasks=3845
+		Total megabyte-milliseconds taken by all map tasks=8493056
+		Total megabyte-milliseconds taken by all reduce tasks=3937280
+	Map-Reduce Framework
+		Map input records=1144
+		Map output records=1142
+		Map output bytes=58434
+		Map output materialized bytes=60730
+		Input split bytes=242
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=733
+		Reduce shuffle bytes=60730
+		Reduce input records=1142
+		Reduce output records=196
+		Spilled Records=2284
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=485
+		CPU time spent (ms)=4930
+		Physical memory (bytes) snapshot=944455680
+		Virtual memory (bytes) snapshot=8010547200
+		Total committed heap usage (bytes)=1012400128
+		Peak Map Physical memory (bytes)=445489152
+		Peak Map Virtual memory (bytes)=2668560384
+		Peak Reduce Physical memory (bytes)=196370432
+		Peak Reduce Virtual memory (bytes)=2674450432
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters
+		Bytes Read=178537
+	File Output Format Counters
+		Bytes Written=24882
+2026-11-15 14:57:37,861 INFO streaming.StreamJob: Output directory: /user/root/mr_output_9
+---------------- KET QUA MR9 ----------------
+Apple|iphone 15|128GB|Hồng	Re_Nhat:TGDD | Dat_Nhat:CellphoneS | Chenh_Lech:300.000 | CellphoneS=21.790.000, TGDD=21.490.000
+Apple|iphone 15|256GB|Hồng	Re_Nhat:TGDD | Dat_Nhat:CellphoneS | Chenh_Lech:500.000 | CellphoneS=24.990.000, TGDD=24.490.000
+Apple|iphone 15|256GB|Xanh	Re_Nhat:TGDD | Dat_Nhat:CellphoneS | Chenh_Lech:500.000 | CellphoneS=24.990.000, TGDD=24.490.000
+Apple|iphone 15|256GB|Đen	Re_Nhat:TGDD | Dat_Nhat:CellphoneS | Chenh_Lech:500.000 | CellphoneS=24.990.000, TGDD=24.490.000
+Apple|iphone 16 plus|128GB|Hồng	Re_Nhat:CellphoneS/TGDD | Dat_Nhat:FPTShop | Chenh_Lech:2.000.000 | CellphoneS=24.990.000, FPTShop=26.990.000, TGDD=24.990.000
+Apple|iphone 16 plus|128GB|Trắng	Re_Nhat:CellphoneS/TGDD | Dat_Nhat:FPTShop | Chenh_Lech:2.000.000 | CellphoneS=24.990.000, FPTShop=26.990.000, TGDD=24.990.000
+Apple|iphone 16 plus|128GB|Xanh	Re_Nhat:CellphoneS/TGDD | Dat_Nhat:FPTShop | Chenh_Lech:2.000.000 | CellphoneS=24.990.000, FPTShop=26.990.000, TGDD=24.990.000
+Apple|iphone 16 plus|128GB|Đen	Re_Nhat:CellphoneS/TGDD | Dat_Nhat:FPTShop | Chenh_Lech:2.000.000 | CellphoneS=24.990.000, FPTShop=26.990.000, TGDD=24.990.000
+Apple|iphone 16 plus|256GB|Hồng	Re_Nhat:CellphoneS | Dat_Nhat:FPTShop | Chenh_Lech:2.100.000 | CellphoneS=27.890.000, FPTShop=29.990.000, TGDD=27.990.000
+Apple|iphone 16 plus|256GB|Trắng	Re_Nhat:CellphoneS | Dat_Nhat:FPTShop | Chenh_Lech:2.100.000 | CellphoneS=27.890.000, FPTShop=29.990.000, TGDD=27.990.000
+Apple|iphone 16 plus|256GB|Xanh	Re_Nhat:CellphoneS | Dat_Nhat:FPTShop | Chenh_Lech:2.100.000 | CellphoneS=27.890.000, FPTShop=29.990.000, TGDD=27.990.000
+Apple|iphone 16 plus|256GB|Đen	Re_Nhat:CellphoneS | Dat_Nhat:FPTShop | Chenh_Lech:2.100.000 | CellphoneS=27.890.000, FPTShop=29.990.000, TGDD=27.990.000
+Apple|iphone 16 plus|512GB|Xanh	Bang_Gia | Chenh_Lech:0 | CellphoneS=28.990.000, FPTShop=28.990.000
+Apple|iphone 16 plus|512GB|Đen	Bang_Gia | Chenh_Lech:0 | CellphoneS=28.990.000, FPTShop=28.990.000
+Apple|iphone 16|128GB|Hồng	Re_Nhat:FPTShop/TGDD | Dat_Nhat:CellphoneS | Chenh_Lech:500.000 | CellphoneS=24.990.000, FPTShop=24.490.000, TGDD=24.490.000
+Apple|iphone 16|128GB|Trắng	Re_Nhat:FPTShop | Dat_Nhat:CellphoneS | Chenh_Lech:500.000 | CellphoneS=24.990.000, FPTShop=24.490.000
+Apple|iphone 16|128GB|Xanh	Re_Nhat:FPTShop/TGDD | Dat_Nhat:CellphoneS | Chenh_Lech:500.000 | CellphoneS=24.990.000, FPTShop=24.490.000, TGDD=24.490.000
+Apple|iphone 16|128GB|Đen	Re_Nhat:FPTShop/TGDD | Dat_Nhat:CellphoneS | Chenh_Lech:500.000 | CellphoneS=24.990.000, FPTShop=24.490.000, TGDD=24.490.000
+Apple|iphone 16|512GB|Trắng	Re_Nhat:CellphoneS | Dat_Nhat:FPTShop | Chenh_Lech:1.000.000 | CellphoneS=26.990.000, FPTShop=27.990.000
+Apple|iphone 16|512GB|Xanh	Re_Nhat:CellphoneS | Dat_Nhat:FPTShop | Chenh_Lech:1.000.000 | CellphoneS=26.990.000, FPTShop=27.990.000
+✔ Xong: Chạy MapReduce trên YARN: MR1, MR2, MR3, MR4, MR5, MR6, MR7, MR8, MR9
+Kiểm tra dữ liệu: MR1=32 dòng, MR2=16 dòng, MR3=3 dòng, MR4=4 dòng, MR5=78 dòng, MR6=17 dòng, MR7=16 dòng, MR8=60 dòng, MR9=196 dòng

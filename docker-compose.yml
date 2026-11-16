@@ -102,6 +102,9 @@ services:
       MAPRED_CONF_yarn_app_mapreduce_am_env: "HADOOP_MAPRED_HOME=/opt/hadoop-3.2.1"
       MAPRED_CONF_mapreduce_map_env: "HADOOP_MAPRED_HOME=/opt/hadoop-3.2.1"
       MAPRED_CONF_mapreduce_reduce_env: "HADOOP_MAPRED_HOME=/opt/hadoop-3.2.1"
+      # Không gửi log vận hành của HiveServer2 về client (Zeppelin, Hue, beeline) -> ẩn dòng
+      # "WARNING: Hive-on-MR is deprecated..." (chỉ là lời nhắc, nhóm cố ý dùng MapReduce trên YARN)
+      HIVE_SITE_CONF_hive_server2_logging_operation_enabled: "false"
     depends_on:
       - hive-metastore
     ports:
@@ -117,6 +120,23 @@ services:
       - "7077:7077"
     environment:
       - INIT_DAEMON_STEP=setup_spark
+    env_file:
+      - ./hadoop.env
+
+  # 9b. Apache Spark Worker: máy thực thi (executor) cho job Spark, đăng ký với spark-master.
+  #     Job PySpark: spark/spark_analysis.py (đọc dữ liệu Sqoop trên HDFS, so sánh với MapReduce).
+  #     Bật riêng (không khởi động lại service khác):  docker compose up -d spark-worker
+  spark-worker:
+    image: bde2020/spark-worker:3.0.0-hadoop3.2
+    container_name: spark-worker
+    depends_on:
+      - spark-master
+    ports:
+      - "8082:8081"          # Worker UI (8081 đã dùng cho Zeppelin)
+    environment:
+      - SPARK_MASTER=spark://spark-master:7077
+      - SPARK_WORKER_CORES=2
+      - SPARK_WORKER_MEMORY=2g
     env_file:
       - ./hadoop.env
 

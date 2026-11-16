@@ -1,6 +1,7 @@
 === [1/5] Tạo topic products_stream (3 partition) ===
+WARNING: Due to limitations in metric names, topics with a period ('.') or underscore ('_') could collide. To avoid issues it is best to use either, but not both.
 Created topic products_stream.
-Topic: products_stream	TopicId: 8ZqprfHLQyKyYhnhKepWzw	PartitionCount: 3	ReplicationFactor: 1	Configs: 
+Topic: products_stream	TopicId: Rsm8Klj1RQ6vwLxDVMVKmA	PartitionCount: 3	ReplicationFactor: 1	Configs: 
 	Topic: products_stream	Partition: 0	Leader: 1	Replicas: 1	Isr: 1
 	Topic: products_stream	Partition: 1	Leader: 1	Replicas: 1	Isr: 1
 	Topic: products_stream	Partition: 2	Leader: 1	Replicas: 1	Isr: 1
@@ -13,9 +14,9 @@ products_stream:2:0
 === [4/5] Consumer: đọc toàn bộ topic -> kafka/consumed_products.jsonl ===
     -> 1144 tin nhắn
 === [5/5] Ghi vào HDFS /user/root/kafka_stream và tạo bảng Hive ===
-2026-11-07 10:04:44,557 INFO sasl.SaslDataTransferClient: SASL encryption trust check: localHostTrusted = false, remoteHostTrusted = false
+2026-11-08 03:39:55,469 INFO sasl.SaslDataTransferClient: SASL encryption trust check: localHostTrusted = false, remoteHostTrusted = false
 Found 1 items
--rw-r--r--   3 root supergroup     432985 2026-11-07 10:04 /user/root/kafka_stream/products.jsonl
+-rw-r--r--   3 root supergroup     432985 2026-11-08 03:39 /user/root/kafka_stream/products.jsonl
 +-------------+---------+-----------+
 |   source    | so_tin  |  gia_tb   |
 +-------------+---------+-----------+

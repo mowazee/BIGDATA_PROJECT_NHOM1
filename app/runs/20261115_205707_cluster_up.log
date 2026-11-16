@@ -1,0 +1,35 @@
+Docker chưa chạy → mở D:\BIGDATA\Docker\Docker Desktop.exe
+   … đang chờ Docker khởi động (20s)
+Docker engine sẵn sàng sau 27 giây.
+▶ docker compose up -d
+ Container mysql-db Starting
+ Container kafka Starting
+ Container spark-master Starting
+ Container hive-metastore-postgresql Starting
+ Container namenode Starting
+ Container mysql-db Started
+ Container kafka Started
+ Container spark-master Started
+ Container hive-metastore-postgresql Started
+ Container namenode Started
+ Container datanode Starting
+ Container datanode Started
+ Container resourcemanager Starting
+ Container hive-metastore Starting
+ Container resourcemanager Started
+ Container nodemanager Starting
+ Container nodemanager Started
+ Container hive-metastore Started
+ Container hive-server Starting
+ Container hive-server Started
+ Container zeppelin Starting
+ Container hue Starting
+ Container zeppelin Started
+ Container hue Started
+✔ Xong: docker compose up -d
+▶ Cài python3 cho namenode/nodemanager (nếu thiếu)
+=== namenode ===
+da co: Python 3.5.3
+=== nodemanager ===
+da co: Python 3.5.3
+✔ Xong: Cài python3 cho namenode/nodemanager (nếu thiếu)

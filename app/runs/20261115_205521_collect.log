@@ -1,0 +1,37 @@
+Đã sao lưu dataset hiện tại vào dataset\_ban_cu\20261115_205514
+▶ Làm sạch lại từ dataset/products_raw.csv
+Đọc 1358 bản ghi thô từ dataset/products_raw.csv
+[1/3] Đã xuất 1358 bản ghi DỮ LIỆU THÔ ra: D:\BIGDATA\repo\crawl\..\dataset\products_raw.csv
+[2/3] Đã xuất 1239 bản ghi DỮ LIỆU SẠCH ra: D:\BIGDATA\repo\crawl\..\dataset\products_cleaned.csv
+Traceback (most recent call last):
+  File [35m"D:\BIGDATA\repo\.venv\Lib\site-packages\mysql\connector\connection_cext.py"[0m, line [35m354[0m, in [35m_open_connection[0m
+    [31mself._cmysql.connect[0m[1;31m(**cnx_kwargs)[0m
+    [31m~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^[0m
+[1;35m_mysql_connector.MySQLInterfaceError[0m: [35mCan't connect to MySQL server on 'localhost:3306' (10061)[0m
+The above exception was the direct cause of the following exception:
+Traceback (most recent call last):
+  File [35m"D:\BIGDATA\repo\app\tasks\reclean.py"[0m, line [35m17[0m, in [35m<module>[0m
+    [31mprocess_and_save[0m[1;31m([tuple(r) for r in rows if len(r) == 10])[0m
+    [31m~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"D:\BIGDATA\repo\crawl\scraper_main.py"[0m, line [35m704[0m, in [35mprocess_and_save[0m
+    conn = init_db()
+  File [35m"D:\BIGDATA\repo\crawl\db_cleaner.py"[0m, line [35m5[0m, in [35minit_db[0m
+    conn = mysql.connector.connect(
+        host="localhost",
+    ...<2 lines>...
+        password="root"
+    )
+  File [35m"D:\BIGDATA\repo\.venv\Lib\site-packages\mysql\connector\pooling.py"[0m, line [35m322[0m, in [35mconnect[0m
+    return CMySQLConnection(*args, **kwargs)
+  File [35m"D:\BIGDATA\repo\.venv\Lib\site-packages\mysql\connector\connection_cext.py"[0m, line [35m142[0m, in [35m__init__[0m
+    [31mself.connect[0m[1;31m(**kwargs)[0m
+    [31m~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^[0m
+  File [35m"D:\BIGDATA\repo\.venv\Lib\site-packages\mysql\connector\abstracts.py"[0m, line [35m1604[0m, in [35mconnect[0m
+    [31mself._open_connection[0m[1;31m()[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^[0m
+  File [35m"D:\BIGDATA\repo\.venv\Lib\site-packages\mysql\connector\connection_cext.py"[0m, line [35m360[0m, in [35m_open_connection[0m
+    raise get_mysql_exception(
+        err.errno, msg=err.msg, sqlstate=err.sqlstate
+    ) from err
+[1;35mmysql.connector.errors.DatabaseError[0m: [35m2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (10061)[0m
+✖ Lỗi (mã thoát 1) ở bước: Làm sạch lại từ dataset/products_raw.csv

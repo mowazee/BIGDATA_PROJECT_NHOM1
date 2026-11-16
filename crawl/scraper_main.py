@@ -20,8 +20,10 @@ from db_cleaner import (
 # - Để test nhanh cả 3 sàn trong 3-4 phút: Đặt MAX_PRODUCTS_PER_SITE = 10, MAX_LOAD_MORE_CLICKS = 2
 # - Để lấy > 1.000 bản ghi thực tế nộp bài: Đặt MAX_PRODUCTS_PER_SITE = 65, MAX_LOAD_MORE_CLICKS = 10
 # ==============================================================================
-MAX_PRODUCTS_PER_SITE = 120     # 80 chỉ còn 980 bản ghi sau làm sạch -> tăng để vượt 1.000
-MAX_LOAD_MORE_CLICKS = 15
+MAX_PRODUCTS_PER_SITE = int(os.environ.get("MAX_PRODUCTS_PER_SITE", 120))  # 80 chỉ còn 980 bản ghi sau làm sạch -> tăng để vượt 1.000
+MAX_LOAD_MORE_CLICKS = int(os.environ.get("MAX_LOAD_MORE_CLICKS", 15))
+# Bảng điều khiển (app/) chọn được sàn cần cào qua biến môi trường SITES="TGDD,CellphoneS,FPTShop"
+SITES = [s.strip() for s in os.environ.get("SITES", "TGDD,CellphoneS,FPTShop").split(",") if s.strip()]
 PAGE_LOAD_TIMEOUT = 40      # giây; quá thời gian này thì dừng tải trang thay vì treo 120s rồi văng lỗi
 
 def get_driver():
@@ -720,6 +722,8 @@ if __name__ == "__main__":
     # Mỗi sàn chạy độc lập: sàn này lỗi không làm mất dữ liệu / không chặn các sàn còn lại.
     # Mỗi sàn dùng 1 phiên Chrome mới để tránh trình duyệt bị treo/rò bộ nhớ sau khi quét lâu.
     for site_name, crawl_fn in [("TGDD", crawl_tgdd), ("CellphoneS", crawl_cellphones), ("FPTShop", crawl_fptshop)]:
+        if site_name not in SITES:
+            continue
         driver = None
         try:
             driver = get_driver()

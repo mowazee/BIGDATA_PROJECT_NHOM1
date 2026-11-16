@@ -1,0 +1,102 @@
+▶ Sqoop import MySQL → HDFS /user/hadoop/hive/warehouse/products
+Warning: /opt/sqoop/../hbase does not exist! HBase imports will fail.
+Please set $HBASE_HOME to the root of your HBase installation.
+Warning: /opt/sqoop/../hcatalog does not exist! HCatalog jobs will fail.
+Please set $HCAT_HOME to the root of your HCatalog installation.
+Warning: /opt/sqoop/../accumulo does not exist! Accumulo imports will fail.
+Please set $ACCUMULO_HOME to the root of your Accumulo installation.
+Warning: /opt/sqoop/../zookeeper does not exist! Accumulo imports will fail.
+Please set $ZOOKEEPER_HOME to the root of your Zookeeper installation.
+/opt/hadoop-3.2.1/libexec/hadoop-functions.sh: line 2401: HADOOP_ORG.APACHE.SQOOP.SQOOP_USER: bad substitution
+/opt/hadoop-3.2.1/libexec/hadoop-functions.sh: line 2366: HADOOP_ORG.APACHE.SQOOP.SQOOP_USER: bad substitution
+/opt/hadoop-3.2.1/libexec/hadoop-functions.sh: line 2461: HADOOP_ORG.APACHE.SQOOP.SQOOP_OPTS: bad substitution
+2026-11-15 14:34:15,248 INFO sqoop.Sqoop: Running Sqoop version: 1.4.7
+2026-11-15 14:34:15,773 WARN tool.BaseSqoopTool: Setting your password on the command-line is insecure. Consider using -P instead.
+2026-11-15 14:34:16,539 INFO manager.MySQLManager: Preparing to use a MySQL streaming resultset.
+2026-11-15 14:34:16,540 INFO tool.CodeGenTool: Beginning code generation
+Loading class `com.mysql.jdbc.Driver'. This is deprecated. The new driver class is `com.mysql.cj.jdbc.Driver'. The driver is automatically registered via the SPI and manual loading of the driver class is generally unnecessary.
+2026-11-15 14:34:19,373 INFO manager.SqlManager: Executing SQL statement: SELECT t.* FROM `products` AS t LIMIT 1
+2026-11-15 14:34:19,740 INFO manager.SqlManager: Executing SQL statement: SELECT t.* FROM `products` AS t LIMIT 1
+2026-11-15 14:34:19,788 INFO orm.CompilationManager: HADOOP_MAPRED_HOME is /opt/hadoop-3.2.1
+Note: /tmp/sqoop-root/compile/c8cb973eb852228643e00c2c59b9642c/products.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+2026-11-15 14:34:32,464 INFO orm.CompilationManager: Writing jar file: /tmp/sqoop-root/compile/c8cb973eb852228643e00c2c59b9642c/products.jar
+2026-11-15 14:34:36,341 INFO tool.ImportTool: Destination directory /user/hadoop/hive/warehouse/products_staging is not present, hence not deleting.
+2026-11-15 14:34:36,341 WARN manager.MySQLManager: It looks like you are importing from mysql.
+2026-11-15 14:34:36,341 WARN manager.MySQLManager: This transfer can be faster! Use the --direct
+2026-11-15 14:34:36,341 WARN manager.MySQLManager: option to exercise a MySQL-specific fast path.
+2026-11-15 14:34:36,341 INFO manager.MySQLManager: Setting zero DATETIME behavior to convertToNull (mysql)
+2026-11-15 14:34:36,386 INFO mapreduce.ImportJobBase: Beginning import of products
+2026-11-15 14:34:37,081 INFO client.RMProxy: Connecting to ResourceManager at resourcemanager/172.18.0.8:8032
+2026-11-15 14:34:38,242 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/root/.staging/job_1794752381422_0002
+2026-11-15 14:34:49,221 INFO db.DBInputFormat: Using read commited transaction isolation
+2026-11-15 14:34:49,362 INFO mapreduce.JobSubmitter: number of splits:1
+2026-11-15 14:34:49,691 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1794752381422_0002
+2026-11-15 14:34:49,692 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-15 14:34:50,223 INFO conf.Configuration: resource-types.xml not found
+2026-11-15 14:34:50,226 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-11-15 14:34:50,374 INFO impl.YarnClientImpl: Submitted application application_1794752381422_0002
+2026-11-15 14:34:50,464 INFO mapreduce.Job: The url to track the job: http://resourcemanager:8088/proxy/application_1794752381422_0002/
+2026-11-15 14:34:50,466 INFO mapreduce.Job: Running job: job_1794752381422_0002
+2026-11-15 14:35:09,989 INFO mapreduce.Job: Job job_1794752381422_0002 running in uber mode : false
+2026-11-15 14:35:09,993 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-15 14:35:22,267 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-15 14:35:23,302 INFO mapreduce.Job: Job job_1794752381422_0002 completed successfully
+2026-11-15 14:35:23,674 INFO mapreduce.Job: Counters: 33
+	File System Counters
+		FILE: Number of bytes read=0
+		FILE: Number of bytes written=235979
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=87
+		HDFS: Number of bytes written=174441
+		HDFS: Number of read operations=6
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters
+		Launched map tasks=1
+		Other local map tasks=1
+		Total time spent by all maps in occupied slots (ms)=9574
+		Total time spent by all reduces in occupied slots (ms)=0
+		Total time spent by all map tasks (ms)=9574
+		Total vcore-milliseconds taken by all map tasks=9574
+		Total megabyte-milliseconds taken by all map tasks=9803776
+	Map-Reduce Framework
+		Map input records=1144
+		Map output records=1144
+		Input split bytes=87
+		Spilled Records=0
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=213
+		CPU time spent (ms)=5850
+		Physical memory (bytes) snapshot=279539712
+		Virtual memory (bytes) snapshot=2676637696
+		Total committed heap usage (bytes)=332922880
+		Peak Map Physical memory (bytes)=279539712
+		Peak Map Virtual memory (bytes)=2676637696
+	File Input Format Counters
+		Bytes Read=0
+	File Output Format Counters
+		Bytes Written=174441
+2026-11-15 14:35:23,691 INFO mapreduce.ImportJobBase: Transferred 170.3525 KB in 46.8984 seconds (3.6324 KB/sec)
+2026-11-15 14:35:23,697 INFO mapreduce.ImportJobBase: Retrieved 1144 records.
+--- Thư mục HDFS:
+Found 1 items
+-rw-r--r--   3 root supergroup     174441 2026-11-15 14:35 /user/hadoop/hive/warehouse/products/part-m-00000
+--- Số dòng trên HDFS: 1144
+✔ Xong: Sqoop import MySQL → HDFS /user/hadoop/hive/warehouse/products
+▶ Chép script tạo bảng vào hive-server
+✔ Xong: Chép script tạo bảng vào hive-server
+▶ Tạo bảng Hive ecommerce_warehouse.products_hive
+null                                                   nullnull                                                   nullnull                                                   nullnull                                                   nullnull                                                   nullnull                                                   nullnull                                                   nullnull                                                   nullnull                                                   nullnull                                                   nullnull                                                   nullnull                                                   nullnull                                                   nullnull                                                   null+-------------+--------+-----------+
+|   source    | so_sp  |  gia_tb   |
++-------------+--------+-----------+
+| CellphoneS  | 395    | 23853417  |
+| FPTShop     | 305    | 24202327  |
+| TGDD        | 444    | 15281815  |
++-------------+--------+-----------+
+✔ Xong: Tạo bảng Hive ecommerce_warehouse.products_hive
+Kiểm tra dữ liệu: MySQL=1144, HDFS=1144, Thứ tự cột=đúng
